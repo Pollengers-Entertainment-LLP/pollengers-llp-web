@@ -3,7 +3,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Film, Camera } from 'lucide-react'; 
+import { Film,Camera, Users, BookOpen, Download, FileText, Calendar, Image as ImageIcon } from 'lucide-react';
 
 import VideoSection from './VideoSection';
 import { fetchYouTubePlaylist } from '@/lib/youtube';
@@ -355,6 +355,25 @@ export default async function TheBandPage() {
             </div>
           </div>
         </section>
+         <hr className="my-16 border-gray-700" />
+        <section className="bg-gray-900/20 border border-gray-900 p-6 rounded-xl space-y-4">
+                    <h2 className="text-lg font-bold flex items-center gap-2 text-gray-200">
+                        <FileText className="w-5 h-5 text-yellow-500" /> Event Assets
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                        Download high-resolution photos, posters, and the technical stage layout for sound engineers.
+                    </p>
+                    <div className="pt-2">
+                        <a
+                            href="/documents/epk/pollengers-epk-2025-low-res.pdf"
+                            download
+                            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gray-900 hover:bg-gray-850 text-white rounded-lg text-xs font-semibold border border-gray-800 transition"
+                        >
+                            <Download className="w-4 h-4 text-yellow-500" />
+                            Download Press Kit PDF
+                        </a>
+                    </div>
+                </section>
 
         <hr className="my-16 border-gray-700" />
 
